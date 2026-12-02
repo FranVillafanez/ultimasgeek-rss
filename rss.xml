@@ -5,7 +5,16 @@
     <link>https://ultimasgeek.com/</link>
     <atom:link href="https://franvillafanez.github.io/ultimasgeek-rss/rss.xml" rel="self" type="application/rss+xml" />
     <description>Feed generado automáticamente desde la home</description>
-    <lastBuildDate>Tue, 01 Dec 2026 06:28:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:00:29 +0000</lastBuildDate>
+
+    <item>
+      <title><![CDATA[Claude llega al Apple Watch: Anthropic lanzó su primera app para el reloj de Apple]]></title>
+      <link>https://ultimasgeek.com/claude-llega-al-apple-watch-anthropic-lanzo-su-primera-app-para-el-reloj-de-apple/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/claude-llega-al-apple-watch-anthropic-lanzo-su-primera-app-para-el-reloj-de-apple/</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/01/Foto-2-1-1000x600.jpg" alt="Claude llega al Apple Watch: Anthropic lanzó su primera app para el reloj de Apple" /></p><p>La aplicación permite hablar con la inteligencia artificial desde la muñeca, retomar conversaciones anteriores y elegir modelos, voces e idiomas. Está disponible para todos los planes de Claude.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/01/Foto-2-1-1000x600.jpg" type="image/jpeg" />
+    </item>
 
     <item>
       <title><![CDATA[Apple lanzó cinco productos de su colección (RED) para combatir el sida]]></title>
@@ -44,15 +53,6 @@
     </item>
 
     <item>
-      <title><![CDATA[Apple lanza un estudio con IA para analizar cómo las personas usan tecnología para cuidar su salud]]></title>
-      <link>https://ultimasgeek.com/apple-lanza-un-estudio-con-ia-para-analizar-como-las-personas-usan-tecnologia-para-cuidar-su-salud/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/apple-lanza-un-estudio-con-ia-para-analizar-como-las-personas-usan-tecnologia-para-cuidar-su-salud/</guid>
-      <pubDate>Mon, 16 Nov 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Apple-Health-AI-Usage-Study-hero_big.jpg.large_-980x600.jpg" alt="Apple lanza un estudio con IA para analizar cómo las personas usan tecnología para cuidar su salud" /></p><p>La investigación podrá sumar hasta 200.000 participantes en Estados Unidos y evaluará la confianza, comprensión y uso cotidiano de herramientas de inteligencia artificial aplicadas a la salud.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Apple-Health-AI-Usage-Study-hero_big.jpg.large_-980x600.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
       <title><![CDATA[Apple desarrolla un agente de IA que podrá controlar aplicaciones y escribir código]]></title>
       <link>https://ultimasgeek.com/apple-desarrolla-un-agente-de-ia-que-podra-controlar-aplicaciones-y-escribir-codigo/</link>
       <guid isPermaLink="true">https://ultimasgeek.com/apple-desarrolla-un-agente-de-ia-que-podra-controlar-aplicaciones-y-escribir-codigo/</guid>
@@ -86,6 +86,33 @@
       <pubDate>Tue, 10 Nov 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/10/gemini_carbon_102726_social_share.width-1300-1000x600.png" alt="Google lanzó Gemini 4 Carbon en todo el mundo: qué puede hacer y quiénes pueden usarlo" /></p><p>La compañía amplió el acceso a su nuevo modelo de inteligencia artificial, diseñado para programación avanzada, ciberseguridad e investigación científica. Estará disponible en varios servicios de Google, aunque con restricciones según la suscripción.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/10/gemini_carbon_102726_social_share.width-1300-1000x600.png" type="image/png" />
+    </item>
+
+    <item>
+      <title><![CDATA[Meta prepara IRL, una nueva app para encontrar eventos y actividades cerca de casa]]></title>
+      <link>https://ultimasgeek.com/meta-prepara-irl-una-nueva-app-para-encontrar-eventos-y-actividades-cerca-de-casa/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/meta-prepara-irl-una-nueva-app-para-encontrar-eventos-y-actividades-cerca-de-casa/</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Screenshot-2026-12-01-at-12.10.10-PM.webp" alt="Meta prepara IRL, una nueva app para encontrar eventos y actividades cerca de casa" /></p><p>La aplicación permitirá descubrir recitales, festivales, mercados y otras propuestas locales, además de conocer cuáles interesan a los amigos. Su lanzamiento está previsto para abril de 2027.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Screenshot-2026-12-01-at-12.10.10-PM.webp" type="image/webp" />
+    </item>
+
+    <item>
+      <title><![CDATA[Thunderbird lanza Thundermail, su alternativa a Gmail: cuánto cuesta y qué ofrece]]></title>
+      <link>https://ultimasgeek.com/thunderbird-lanza-thundermail-su-alternativa-a-gmail-cuanto-cuesta-y-que-ofrece/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/thunderbird-lanza-thundermail-su-alternativa-a-gmail-cuanto-cuesta-y-que-ofrece/</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Diseno-sin-titulo-3-1000x600.jpg" alt="Thunderbird lanza Thundermail, su alternativa a Gmail: cuánto cuesta y qué ofrece" /></p><p>El nuevo servicio de correo electrónico promete una experiencia sin publicidad, ofrece 30 GB de almacenamiento y prevé su lanzamiento general para 2027.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Diseno-sin-titulo-3-1000x600.jpg" type="image/jpeg" />
+    </item>
+
+    <item>
+      <title><![CDATA[Meta lanzó Muse Charm, su nuevo dispositivo de inteligencia artificial: cuánto cuesta y cómo funciona]]></title>
+      <link>https://ultimasgeek.com/meta-lanzo-muse-charm-su-nuevo-dispositivo-de-inteligencia-artificial-cuanto-cuesta-y-como-funciona/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/meta-lanzo-muse-charm-su-nuevo-dispositivo-de-inteligencia-artificial-cuanto-cuesta-y-como-funciona/</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/musecharm-1000x600.webp" alt="Meta lanzó Muse Charm, su nuevo dispositivo de inteligencia artificial: cuánto cuesta y cómo funciona" /></p><p>El pequeño equipo permite conversar con el agente Muse sin usar el celular y cuesta 299 dólares. Incluye conexión 5G durante un año y hasta 24 horas de batería.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/musecharm-1000x600.webp" type="image/webp" />
     </item>
 
     <item>
@@ -188,48 +215,21 @@
     </item>
 
     <item>
+      <title><![CDATA[Apple lanza un estudio con IA para analizar cómo las personas usan tecnología para cuidar su salud]]></title>
+      <link>https://ultimasgeek.com/apple-lanza-un-estudio-con-ia-para-analizar-como-las-personas-usan-tecnologia-para-cuidar-su-salud/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/apple-lanza-un-estudio-con-ia-para-analizar-como-las-personas-usan-tecnologia-para-cuidar-su-salud/</guid>
+      <pubDate>Mon, 16 Nov 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Apple-Health-AI-Usage-Study-hero_big.jpg.large_-980x600.jpg" alt="Apple lanza un estudio con IA para analizar cómo las personas usan tecnología para cuidar su salud" /></p><p>La investigación podrá sumar hasta 200.000 participantes en Estados Unidos y evaluará la confianza, comprensión y uso cotidiano de herramientas de inteligencia artificial aplicadas a la salud.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Apple-Health-AI-Usage-Study-hero_big.jpg.large_-980x600.jpg" type="image/jpeg" />
+    </item>
+
+    <item>
       <title><![CDATA[WhatsApp suma una función con inteligencia artificial para ampliar fotos en el iPhone]]></title>
       <link>https://ultimasgeek.com/whatsapp-suma-una-funcion-con-inteligencia-artificial-para-ampliar-fotos-en-el-iphone/</link>
       <guid isPermaLink="true">https://ultimasgeek.com/whatsapp-suma-una-funcion-con-inteligencia-artificial-para-ampliar-fotos-en-el-iphone/</guid>
       <pubDate>Thu, 05 Nov 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2023/11/7IKZJEXCYRP7RBMXFEOFGPG7S4-1000x600.jpg" alt="WhatsApp suma una función con inteligencia artificial para ampliar fotos en el iPhone" /></p><p>La aplicación comenzó a desplegar una herramienta de Meta AI que genera contenido alrededor de una imagen y permite adaptarla al formato vertical 9:16 antes de compartirla.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2023/11/7IKZJEXCYRP7RBMXFEOFGPG7S4-1000x600.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
-      <title><![CDATA[Apple prepara HomeView para sumar chatbots de inteligencia artificial de terceros]]></title>
-      <link>https://ultimasgeek.com/apple-prepara-homeview-para-sumar-chatbots-de-inteligencia-artificial-de-terceros/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/apple-prepara-homeview-para-sumar-chatbots-de-inteligencia-artificial-de-terceros/</guid>
-      <pubDate>Thu, 05 Nov 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/10/2026-10-13-10.09.15-1000x600.jpg" alt="Apple prepara HomeView para sumar chatbots de inteligencia artificial de terceros" /></p><p>Código detectado en la beta de iOS 27.3 apunta a que el dispositivo podría admitir servicios como ChatGPT y Claude, aunque Apple todavía no anunció oficialmente la función.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/10/2026-10-13-10.09.15-1000x600.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
-      <title><![CDATA[Apple amplía al español su renovada app Salud con Apple Intelligence]]></title>
-      <link>https://ultimasgeek.com/apple-amplia-al-espanol-su-renovada-app-salud-con-apple-intelligence/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/apple-amplia-al-espanol-su-renovada-app-salud-con-apple-intelligence/</guid>
-      <pubDate>Tue, 03 Nov 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Apple-Health-app-language-expansion_quick-read-16x9.jpg.large_-1000x600.jpg" alt="Apple amplía al español su renovada app Salud con Apple Intelligence" /></p><p>La actualización suma nuevos idiomas y funciones para analizar sueño, actividad, corazón y longevidad. Ya está disponible para desarrolladores con iOS 27.3 y llegará como actualización gratuita durante 2026.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Apple-Health-app-language-expansion_quick-read-16x9.jpg.large_-1000x600.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
-      <title><![CDATA[Apple alertó a usuarios de iPhone en 99 países por posibles ataques con software espía]]></title>
-      <link>https://ultimasgeek.com/apple-alerto-a-usuarios-de-iphone-en-99-paises-por-posibles-ataques-con-software-espia/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/apple-alerto-a-usuarios-de-iphone-en-99-paises-por-posibles-ataques-con-software-espia/</guid>
-      <pubDate>Tue, 03 Nov 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/image-2-1000x600.jpeg" alt="Apple alertó a usuarios de iPhone en 99 países por posibles ataques con software espía" /></p><p>La compañía envió nuevas notificaciones por intentos de espionaje dirigidos. Autoridades de Alemania investigan ataques contra legisladores y funcionarios.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/image-2-1000x600.jpeg" type="image/jpeg" />
-    </item>
-
-    <item>
-      <title><![CDATA[Google lanzó Omni 1.2 Flash en Vids: permite crear videos con IA gratis]]></title>
-      <link>https://ultimasgeek.com/google-lanzo-omni-1-2-flash-en-vids-permite-crear-videos-con-ia-gratis/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/google-lanzo-omni-1-2-flash-en-vids-permite-crear-videos-con-ia-gratis/</guid>
-      <pubDate>Thu, 05 Nov 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/pics-blog-header-2784x1566.width-1200.format-webp-1000x600.webp" alt="Google lanzó Omni 1.2 Flash en Vids: permite crear videos con IA gratis" /></p><p>La compañía incorporó su nuevo modelo de generación de video a Google Vids. Los usuarios podrán crear hasta tres clips de 15 segundos por mes sin costo.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/pics-blog-header-2784x1566.width-1200.format-webp-1000x600.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
