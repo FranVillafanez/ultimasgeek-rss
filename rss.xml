@@ -5,7 +5,16 @@
     <link>https://ultimasgeek.com/</link>
     <atom:link href="https://franvillafanez.github.io/ultimasgeek-rss/rss.xml" rel="self" type="application/rss+xml" />
     <description>Feed generado automáticamente desde la home</description>
-    <lastBuildDate>Thu, 03 Dec 2026 04:37:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:43:56 +0000</lastBuildDate>
+
+    <item>
+      <title><![CDATA[Apple, Google y Microsoft alertan sobre riesgos en el cifrado de datos y piden reforzar la seguridad]]></title>
+      <link>https://ultimasgeek.com/apple-google-y-microsoft-alertan-sobre-riesgos-en-el-cifrado-de-datos-y-piden-reforzar-la-seguridad/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/apple-google-y-microsoft-alertan-sobre-riesgos-en-el-cifrado-de-datos-y-piden-reforzar-la-seguridad/</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Diseno-sin-titulo-1000x600.jpg" alt="Apple, Google y Microsoft alertan sobre riesgos en el cifrado de datos y piden reforzar la seguridad" /></p><p>Ocho gigantes tecnológicos respaldaron una advertencia del gobierno de Estados Unidos sobre los avances de la inteligencia artificial y reclamaron acelerar la adopción de nuevos sistemas de protección digital.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Diseno-sin-titulo-1000x600.jpg" type="image/jpeg" />
+    </item>
 
     <item>
       <title><![CDATA[Claude llega al Apple Watch: Anthropic lanzó su primera app para el reloj de Apple]]></title>
@@ -41,15 +50,6 @@
       <pubDate>Thu, 19 Nov 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Screenshot-2023-12-07-at-9.22.13-1000x600.webp" alt="Google suma a Gemini una función para controlar aplicaciones y realizar tareas en una Mac" /></p><p>La inteligencia artificial podrá hacer clic, escribir, navegar por menús y completar procesos de varios pasos mientras el usuario continúa utilizando su computadora.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Screenshot-2023-12-07-at-9.22.13-1000x600.webp" type="image/webp" />
-    </item>
-
-    <item>
-      <title><![CDATA[Una falla afecta a iCloud, App Store y otros servicios de Apple]]></title>
-      <link>https://ultimasgeek.com/una-falla-afecta-a-icloud-app-store-y-otros-servicios-de-apple/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/una-falla-afecta-a-icloud-app-store-y-otros-servicios-de-apple/</guid>
-      <pubDate>Tue, 17 Nov 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/YQ3QOC2NXBA7FNPHGXLYQT5LNE-1000x600.png" alt="Una falla afecta a iCloud, App Store y otros servicios de Apple" /></p><p>Usuarios reportaron problemas para iniciar sesión, descargar aplicaciones y utilizar distintas plataformas de la compañía, aunque Apple no reconoció una interrupción general en su página oficial.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/YQ3QOC2NXBA7FNPHGXLYQT5LNE-1000x600.png" type="image/png" />
     </item>
 
     <item>
@@ -152,15 +152,6 @@
     </item>
 
     <item>
-      <title><![CDATA[WhatsApp prepara una nueva función para tener internet en el exterior sin cambiar de chip]]></title>
-      <link>https://ultimasgeek.com/whatsapp-prepara-una-nueva-funcion-para-tener-internet-en-el-exterior-sin-cambiar-de-chip/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/whatsapp-prepara-una-nueva-funcion-para-tener-internet-en-el-exterior-sin-cambiar-de-chip/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/imagen-destacada-5.jpg" alt="WhatsApp prepara una nueva función para tener internet en el exterior sin cambiar de chip" /></p><p>La aplicación permitirá contratar planes de datos móviles mediante una eSIM y activarlos al llegar al destino. Cómo funcionaría y qué se sabe sobre su lanzamiento.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/imagen-destacada-5.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
       <title><![CDATA[Claude ya permite crear e instalar aplicaciones en Mac y Windows con inteligencia artificial]]></title>
       <link>https://ultimasgeek.com/claude-ya-permite-crear-e-instalar-aplicaciones-en-mac-y-windows-con-inteligencia-artificial/</link>
       <guid isPermaLink="true">https://ultimasgeek.com/claude-ya-permite-crear-e-instalar-aplicaciones-en-mac-y-windows-con-inteligencia-artificial/</guid>
@@ -206,12 +197,12 @@
     </item>
 
     <item>
-      <title><![CDATA[OpenAI lanzó GPT-6.2 Astra y Sol: qué cambia en ChatGPT y Codex]]></title>
-      <link>https://ultimasgeek.com/openai-lanzo-gpt-6-2-astra-y-sol-que-cambia-en-chatgpt-y-codex/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/openai-lanzo-gpt-6-2-astra-y-sol-que-cambia-en-chatgpt-y-codex/</guid>
+      <title><![CDATA[Una falla afecta a iCloud, App Store y otros servicios de Apple]]></title>
+      <link>https://ultimasgeek.com/una-falla-afecta-a-icloud-app-store-y-otros-servicios-de-apple/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/una-falla-afecta-a-icloud-app-store-y-otros-servicios-de-apple/</guid>
       <pubDate>Tue, 17 Nov 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2025/12/ChatGPT-Voice-Chat-713014516-1000x600.jpeg" alt="OpenAI lanzó GPT-6.2 Astra y Sol: qué cambia en ChatGPT y Codex" /></p><p>Los nuevos modelos apuntan a mejorar tareas profesionales, programación y creación de documentos. Ya están disponibles en ChatGPT Work, Codex y la API.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2025/12/ChatGPT-Voice-Chat-713014516-1000x600.jpeg" type="image/jpeg" />
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/YQ3QOC2NXBA7FNPHGXLYQT5LNE-1000x600.png" alt="Una falla afecta a iCloud, App Store y otros servicios de Apple" /></p><p>Usuarios reportaron problemas para iniciar sesión, descargar aplicaciones y utilizar distintas plataformas de la compañía, aunque Apple no reconoció una interrupción general en su página oficial.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/YQ3QOC2NXBA7FNPHGXLYQT5LNE-1000x600.png" type="image/png" />
     </item>
 
     <item>
@@ -230,6 +221,15 @@
       <pubDate>Thu, 05 Nov 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2023/11/7IKZJEXCYRP7RBMXFEOFGPG7S4-1000x600.jpg" alt="WhatsApp suma una función con inteligencia artificial para ampliar fotos en el iPhone" /></p><p>La aplicación comenzó a desplegar una herramienta de Meta AI que genera contenido alrededor de una imagen y permite adaptarla al formato vertical 9:16 antes de compartirla.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2023/11/7IKZJEXCYRP7RBMXFEOFGPG7S4-1000x600.jpg" type="image/jpeg" />
+    </item>
+
+    <item>
+      <title><![CDATA[Apple prepara HomeView para sumar chatbots de inteligencia artificial de terceros]]></title>
+      <link>https://ultimasgeek.com/apple-prepara-homeview-para-sumar-chatbots-de-inteligencia-artificial-de-terceros/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/apple-prepara-homeview-para-sumar-chatbots-de-inteligencia-artificial-de-terceros/</guid>
+      <pubDate>Thu, 05 Nov 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/10/2026-10-13-10.09.15-1000x600.jpg" alt="Apple prepara HomeView para sumar chatbots de inteligencia artificial de terceros" /></p><p>Código detectado en la beta de iOS 27.3 apunta a que el dispositivo podría admitir servicios como ChatGPT y Claude, aunque Apple todavía no anunció oficialmente la función.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/10/2026-10-13-10.09.15-1000x600.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
