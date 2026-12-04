@@ -5,7 +5,16 @@
     <link>https://ultimasgeek.com/</link>
     <atom:link href="https://franvillafanez.github.io/ultimasgeek-rss/rss.xml" rel="self" type="application/rss+xml" />
     <description>Feed generado automáticamente desde la home</description>
-    <lastBuildDate>Fri, 04 Dec 2026 14:23:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:20:16 +0000</lastBuildDate>
+
+    <item>
+      <title><![CDATA[WhatsApp alerta a usuarios de iPhone: deberán actualizar iOS para evitar ataques]]></title>
+      <link>https://ultimasgeek.com/whatsapp-alerta-a-usuarios-de-iphone-deberan-actualizar-ios-para-evitar-ataques/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/whatsapp-alerta-a-usuarios-de-iphone-deberan-actualizar-ios-para-evitar-ataques/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/01/WhatsApp-VLOP-en-Europa-9-1089476513-1000x600.jpg" alt="WhatsApp alerta a usuarios de iPhone: deberán actualizar iOS para evitar ataques" /></p><p>La aplicación comenzó a enviar advertencias por una falla de seguridad que permite infectar celulares al visitar sitios web maliciosos. Quienes no actualicen el sistema podrían perder el acceso a sus cuentas.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/01/WhatsApp-VLOP-en-Europa-9-1089476513-1000x600.jpg" type="image/jpeg" />
+    </item>
 
     <item>
       <title><![CDATA[Apple, Google y Microsoft alertan sobre riesgos en el cifrado de datos y piden reforzar la seguridad]]></title>
@@ -44,21 +53,21 @@
     </item>
 
     <item>
-      <title><![CDATA[Google suma a Gemini una función para controlar aplicaciones y realizar tareas en una Mac]]></title>
-      <link>https://ultimasgeek.com/google-suma-a-gemini-una-funcion-para-controlar-aplicaciones-y-realizar-tareas-en-una-mac/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/google-suma-a-gemini-una-funcion-para-controlar-aplicaciones-y-realizar-tareas-en-una-mac/</guid>
-      <pubDate>Thu, 19 Nov 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Screenshot-2023-12-07-at-9.22.13-1000x600.webp" alt="Google suma a Gemini una función para controlar aplicaciones y realizar tareas en una Mac" /></p><p>La inteligencia artificial podrá hacer clic, escribir, navegar por menús y completar procesos de varios pasos mientras el usuario continúa utilizando su computadora.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Screenshot-2023-12-07-at-9.22.13-1000x600.webp" type="image/webp" />
-    </item>
-
-    <item>
       <title><![CDATA[Apple desarrolla un agente de IA que podrá controlar aplicaciones y escribir código]]></title>
       <link>https://ultimasgeek.com/apple-desarrolla-un-agente-de-ia-que-podra-controlar-aplicaciones-y-escribir-codigo/</link>
       <guid isPermaLink="true">https://ultimasgeek.com/apple-desarrolla-un-agente-de-ia-que-podra-controlar-aplicaciones-y-escribir-codigo/</guid>
       <pubDate>Fri, 20 Nov 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/images-4.jpeg" alt="Apple desarrolla un agente de IA que podrá controlar aplicaciones y escribir código" /></p><p>La compañía busca crear un asistente capaz de navegar por internet, manejar aplicaciones y ejecutar tareas complejas en nombre del usuario. El proyecto surge de nuevas ofertas laborales publicadas por Apple.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/images-4.jpeg" type="image/jpeg" />
+    </item>
+
+    <item>
+      <title><![CDATA[Google suma a Gemini una función para controlar aplicaciones y realizar tareas en una Mac]]></title>
+      <link>https://ultimasgeek.com/google-suma-a-gemini-una-funcion-para-controlar-aplicaciones-y-realizar-tareas-en-una-mac/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/google-suma-a-gemini-una-funcion-para-controlar-aplicaciones-y-realizar-tareas-en-una-mac/</guid>
+      <pubDate>Thu, 19 Nov 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Screenshot-2023-12-07-at-9.22.13-1000x600.webp" alt="Google suma a Gemini una función para controlar aplicaciones y realizar tareas en una Mac" /></p><p>La inteligencia artificial podrá hacer clic, escribir, navegar por menús y completar procesos de varios pasos mientras el usuario continúa utilizando su computadora.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Screenshot-2023-12-07-at-9.22.13-1000x600.webp" type="image/webp" />
     </item>
 
     <item>
@@ -185,15 +194,6 @@
       <pubDate>Fri, 20 Nov 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/imagen-destacada-6.jpg" alt="OpenAI prueba Dots en ChatGPT Plus: qué pueden hacer los nuevos agentes de inteligencia artificial" /></p><p>La compañía comenzó a habilitar sus agentes personales para un grupo reducido de usuarios del plan de 20 dólares mensuales. Dots pueden trabajar de forma autónoma, conectarse con aplicaciones y avanzar en tareas incluso cuando el usuario no está usando ChatGPT.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/imagen-destacada-6.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
-      <title><![CDATA[Microsoft renueva Copilot: suma Autopilot y una IA que puede trabajar sin esperar instrucciones]]></title>
-      <link>https://ultimasgeek.com/microsoft-renueva-copilot-suma-autopilot-y-una-ia-que-puede-trabajar-sin-esperar-instrucciones/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/microsoft-renueva-copilot-suma-autopilot-y-una-ia-que-puede-trabajar-sin-esperar-instrucciones/</guid>
-      <pubDate>Wed, 18 Nov 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Copilot-Blog-Header_Hero-Blog_Ignite-FY27-2048x1152-1-1000x600.webp" alt="Microsoft renueva Copilot: suma Autopilot y una IA que puede trabajar sin esperar instrucciones" /></p><p>La compañía presentó en Microsoft Ignite 2026 nuevas funciones para delegar tareas, crear aplicaciones y controlar el gasto en inteligencia artificial dentro de las empresas.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Copilot-Blog-Header_Hero-Blog_Ignite-FY27-2048x1152-1-1000x600.webp" type="image/webp" />
     </item>
 
     <item>
