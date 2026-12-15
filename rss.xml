@@ -5,7 +5,25 @@
     <link>https://ultimasgeek.com/</link>
     <atom:link href="https://franvillafanez.github.io/ultimasgeek-rss/rss.xml" rel="self" type="application/rss+xml" />
     <description>Feed generado automáticamente desde la home</description>
-    <lastBuildDate>Mon, 14 Dec 2026 16:54:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:09:50 +0000</lastBuildDate>
+
+    <item>
+      <title><![CDATA[Apple empieza a ensamblar el Mac mini en Houston]]></title>
+      <link>https://ultimasgeek.com/apple-empieza-a-ensamblar-el-mac-mini-en-houston/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/apple-empieza-a-ensamblar-el-mac-mini-en-houston/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/mac-mini-houston-apple.jpeg" alt="Apple empieza a ensamblar el Mac mini en Houston" /></p><p>Los primeros equipos que salieron de la planta de Texas llegarán a clientes de Estados Unidos la semana próxima. El ensamblaje final se realiza con componentes de distintos países.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/mac-mini-houston-apple.jpeg" type="image/jpeg" />
+    </item>
+
+    <item>
+      <title><![CDATA[Claude ya permite crear widgets personalizados para iPhone y Android con inteligencia artificial]]></title>
+      <link>https://ultimasgeek.com/claude-widgets-personalizados-iphone-android/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/claude-widgets-personalizados-iphone-android/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/06/GettyImages-2191761606.jpg-1000x600.webp" alt="Claude ya permite crear widgets personalizados para iPhone y Android con inteligencia artificial" /></p><p>La nueva función de Anthropic permite diseñar widgets mediante instrucciones de texto, personalizar su apariencia y mostrar información de aplicaciones conectadas.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/06/GettyImages-2191761606.jpg-1000x600.webp" type="image/webp" />
+    </item>
 
     <item>
       <title><![CDATA[ChatGPT volvió a ser la aplicación más descargada de iPhone en Estados Unidos]]></title>
@@ -35,21 +53,12 @@
     </item>
 
     <item>
-      <title><![CDATA[WhatsApp alerta a usuarios de iPhone: deberán actualizar iOS para evitar ataques]]></title>
-      <link>https://ultimasgeek.com/whatsapp-alerta-a-usuarios-de-iphone-deberan-actualizar-ios-para-evitar-ataques/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/whatsapp-alerta-a-usuarios-de-iphone-deberan-actualizar-ios-para-evitar-ataques/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/01/WhatsApp-VLOP-en-Europa-9-1089476513-1000x600.jpg" alt="WhatsApp alerta a usuarios de iPhone: deberán actualizar iOS para evitar ataques" /></p><p>La aplicación comenzó a enviar advertencias por una falla de seguridad que permite infectar celulares al visitar sitios web maliciosos. Quienes no actualicen el sistema podrían perder el acceso a sus cuentas.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/01/WhatsApp-VLOP-en-Europa-9-1089476513-1000x600.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
-      <title><![CDATA[Apple, Google y Microsoft alertan sobre riesgos en el cifrado de datos y piden reforzar la seguridad]]></title>
-      <link>https://ultimasgeek.com/apple-google-y-microsoft-alertan-sobre-riesgos-en-el-cifrado-de-datos-y-piden-reforzar-la-seguridad/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/apple-google-y-microsoft-alertan-sobre-riesgos-en-el-cifrado-de-datos-y-piden-reforzar-la-seguridad/</guid>
-      <pubDate>Thu, 03 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Diseno-sin-titulo-1000x600.jpg" alt="Apple, Google y Microsoft alertan sobre riesgos en el cifrado de datos y piden reforzar la seguridad" /></p><p>Ocho gigantes tecnológicos respaldaron una advertencia del gobierno de Estados Unidos sobre los avances de la inteligencia artificial y reclamaron acelerar la adopción de nuevos sistemas de protección digital.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Diseno-sin-titulo-1000x600.jpg" type="image/jpeg" />
+      <title><![CDATA[Google renueva Gemini para convertirlo en un asistente personal más autónomo]]></title>
+      <link>https://ultimasgeek.com/google-gemini-agent-asistente-inteligencia-artificial/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/google-gemini-agent-asistente-inteligencia-artificial/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/04/Gemini_for_MacOS_01_Hero_16x9.width-1200.format-webp-1000x600.webp" alt="Google renueva Gemini para convertirlo en un asistente personal más autónomo" /></p><p>La compañía incorpora una nueva interfaz que permite delegar tareas, consultar correos, buscar productos y realizar llamadas. También amplía las capacidades de Gemini Live.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/04/Gemini_for_MacOS_01_Hero_16x9.width-1200.format-webp-1000x600.webp" type="image/webp" />
     </item>
 
     <item>
@@ -89,12 +98,12 @@
     </item>
 
     <item>
-      <title><![CDATA[Apple desarrolla un agente de IA que podrá controlar aplicaciones y escribir código]]></title>
-      <link>https://ultimasgeek.com/apple-desarrolla-un-agente-de-ia-que-podra-controlar-aplicaciones-y-escribir-codigo/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/apple-desarrolla-un-agente-de-ia-que-podra-controlar-aplicaciones-y-escribir-codigo/</guid>
-      <pubDate>Fri, 20 Nov 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/images-4.jpeg" alt="Apple desarrolla un agente de IA que podrá controlar aplicaciones y escribir código" /></p><p>La compañía busca crear un asistente capaz de navegar por internet, manejar aplicaciones y ejecutar tareas complejas en nombre del usuario. El proyecto surge de nuevas ofertas laborales publicadas por Apple.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/images-4.jpeg" type="image/jpeg" />
+      <title><![CDATA[OpenAI prepara un anuncio sorpresa para este lunes: a qué hora y qué se sabe]]></title>
+      <link>https://ultimasgeek.com/openai-prepara-un-anuncio-sorpresa-para-este-lunes-a-que-hora-y-que-se-sabe/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/openai-prepara-un-anuncio-sorpresa-para-este-lunes-a-que-hora-y-que-se-sabe/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/01/OpenAI_11zon-1775833454-1000x600.jpg" alt="OpenAI prepara un anuncio sorpresa para este lunes: a qué hora y qué se sabe" /></p><p>La compañía creadora de ChatGPT confirmó una transmisión en vivo para las 16 de Argentina, aunque todavía no reveló qué presentará.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/01/OpenAI_11zon-1775833454-1000x600.jpg" type="image/jpeg" />
     </item>
 
     <item>
@@ -125,24 +134,6 @@
     </item>
 
     <item>
-      <title><![CDATA[Instagram llega a los televisores de Argentina: cómo funciona la nueva aplicación]]></title>
-      <link>https://ultimasgeek.com/instagram-llega-a-los-televisores-de-argentina-como-funciona-la-nueva-aplicacion/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/instagram-llega-a-los-televisores-de-argentina-como-funciona-la-nueva-aplicacion/</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/72611_750.jpg" alt="Instagram llega a los televisores de Argentina: cómo funciona la nueva aplicación" /></p><p>La red social de Meta amplió su servicio para televisores a siete países, incluida la Argentina. Permite mirar Reels en pantalla grande desde Apple TV, Google TV y Amazon Fire TV.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/72611_750.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
-      <title><![CDATA[WhatsApp incorpora alertas contra estafas e Instagram suma avisos para proteger a los adolescentes]]></title>
-      <link>https://ultimasgeek.com/whatsapp-incorpora-alertas-contra-estafas-e-instagram-suma-avisos-para-proteger-a-los-adolescentes/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/whatsapp-incorpora-alertas-contra-estafas-e-instagram-suma-avisos-para-proteger-a-los-adolescentes/</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/926023104_1740471914110792_4396271955521722402_n-1000x600.webp" alt="WhatsApp incorpora alertas contra estafas e Instagram suma avisos para proteger a los adolescentes" /></p><p>Meta anunció nuevas herramientas de seguridad para detectar mensajes fraudulentos en WhatsApp y advertir a los padres sobre posibles casos de extorsión sexual en Instagram.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/926023104_1740471914110792_4396271955521722402_n-1000x600.webp" type="image/webp" />
-    </item>
-
-    <item>
       <title><![CDATA[OpenAI presenta GPT-6.3 Astra con análisis directo de audio y video]]></title>
       <link>https://ultimasgeek.com/openai-gpt-6-3-astra-audio-video/</link>
       <guid isPermaLink="true">https://ultimasgeek.com/openai-gpt-6-3-astra-audio-video/</guid>
@@ -161,21 +152,21 @@
     </item>
 
     <item>
-      <title><![CDATA[Instagram limitará el alcance de contenidos creados con IA que no estén identificados]]></title>
-      <link>https://ultimasgeek.com/instagram-limitara-el-alcance-de-contenidos-creados-con-ia-que-no-esten-identificados/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/instagram-limitara-el-alcance-de-contenidos-creados-con-ia-que-no-esten-identificados/</guid>
-      <pubDate>Wed, 02 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2023/06/ig-1000x600.png" alt="Instagram limitará el alcance de contenidos creados con IA que no estén identificados" /></p><p>La red social dejará fuera de sus recomendaciones a imágenes, videos y audios realistas generados con inteligencia artificial que no tengan la etiqueta correspondiente. La medida también puede afectar a las cuentas reincidentes.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2023/06/ig-1000x600.png" type="image/png" />
+      <title><![CDATA[Apple, Google y Microsoft alertan sobre riesgos en el cifrado de datos y piden reforzar la seguridad]]></title>
+      <link>https://ultimasgeek.com/apple-google-y-microsoft-alertan-sobre-riesgos-en-el-cifrado-de-datos-y-piden-reforzar-la-seguridad/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/apple-google-y-microsoft-alertan-sobre-riesgos-en-el-cifrado-de-datos-y-piden-reforzar-la-seguridad/</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Diseno-sin-titulo-1000x600.jpg" alt="Apple, Google y Microsoft alertan sobre riesgos en el cifrado de datos y piden reforzar la seguridad" /></p><p>Ocho gigantes tecnológicos respaldaron una advertencia del gobierno de Estados Unidos sobre los avances de la inteligencia artificial y reclamaron acelerar la adopción de nuevos sistemas de protección digital.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Diseno-sin-titulo-1000x600.jpg" type="image/jpeg" />
     </item>
 
     <item>
-      <title><![CDATA[OpenAI amplía ChatGPT Dots y lo lleva al plan Plus de 20 dólares mensuales]]></title>
-      <link>https://ultimasgeek.com/openai-amplia-chatgpt-dots-y-lo-lleva-al-plan-plus-de-20-dolares-mensuales/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/openai-amplia-chatgpt-dots-y-lo-lleva-al-plan-plus-de-20-dolares-mensuales/</guid>
-      <pubDate>Wed, 02 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Art_Card___Landscape___16_9___1920_1080-1000x600.png" alt="OpenAI amplía ChatGPT Dots y lo lleva al plan Plus de 20 dólares mensuales" /></p><p>El asistente autónomo de ChatGPT, que puede trabajar entre conversaciones y ejecutar tareas de forma proactiva, amplía su alcance mundial y deja de requerir un plan de 100 dólares para la mayoría de los usuarios.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Art_Card___Landscape___16_9___1920_1080-1000x600.png" type="image/png" />
+      <title><![CDATA[WhatsApp alerta a usuarios de iPhone: deberán actualizar iOS para evitar ataques]]></title>
+      <link>https://ultimasgeek.com/whatsapp-alerta-a-usuarios-de-iphone-deberan-actualizar-ios-para-evitar-ataques/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/whatsapp-alerta-a-usuarios-de-iphone-deberan-actualizar-ios-para-evitar-ataques/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/01/WhatsApp-VLOP-en-Europa-9-1089476513-1000x600.jpg" alt="WhatsApp alerta a usuarios de iPhone: deberán actualizar iOS para evitar ataques" /></p><p>La aplicación comenzó a enviar advertencias por una falla de seguridad que permite infectar celulares al visitar sitios web maliciosos. Quienes no actualicen el sistema podrían perder el acceso a sus cuentas.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/01/WhatsApp-VLOP-en-Europa-9-1089476513-1000x600.jpg" type="image/jpeg" />
     </item>
 
     <item>
@@ -212,6 +203,15 @@
       <pubDate>Thu, 19 Nov 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Screenshot-2023-12-07-at-9.22.13-1000x600.webp" alt="Google suma a Gemini una función para controlar aplicaciones y realizar tareas en una Mac" /></p><p>La inteligencia artificial podrá hacer clic, escribir, navegar por menús y completar procesos de varios pasos mientras el usuario continúa utilizando su computadora.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/Screenshot-2023-12-07-at-9.22.13-1000x600.webp" type="image/webp" />
+    </item>
+
+    <item>
+      <title><![CDATA[Apple desarrolla un agente de IA que podrá controlar aplicaciones y escribir código]]></title>
+      <link>https://ultimasgeek.com/apple-desarrolla-un-agente-de-ia-que-podra-controlar-aplicaciones-y-escribir-codigo/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/apple-desarrolla-un-agente-de-ia-que-podra-controlar-aplicaciones-y-escribir-codigo/</guid>
+      <pubDate>Fri, 20 Nov 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/images-4.jpeg" alt="Apple desarrolla un agente de IA que podrá controlar aplicaciones y escribir código" /></p><p>La compañía busca crear un asistente capaz de navegar por internet, manejar aplicaciones y ejecutar tareas complejas en nombre del usuario. El proyecto surge de nuevas ofertas laborales publicadas por Apple.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/images-4.jpeg" type="image/jpeg" />
     </item>
 
     <item>
