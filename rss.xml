@@ -5,7 +5,16 @@
     <link>https://ultimasgeek.com/</link>
     <atom:link href="https://franvillafanez.github.io/ultimasgeek-rss/rss.xml" rel="self" type="application/rss+xml" />
     <description>Feed generado automáticamente desde la home</description>
-    <lastBuildDate>Fri, 18 Dec 2026 01:14:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:42:46 +0000</lastBuildDate>
+
+    <item>
+      <title><![CDATA[OpenAI lanzó ChatGPT para Apple Watch: permite usar asistentes de IA desde el reloj]]></title>
+      <link>https://ultimasgeek.com/openai-lanzo-chatgpt-para-apple-watch-permite-usar-asistentes-de-ia-desde-el-reloj/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/openai-lanzo-chatgpt-para-apple-watch-permite-usar-asistentes-de-ia-desde-el-reloj/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Access-your-dot-on-Apple-Watch-1-14-screenshot-1000x600.jpg" alt="OpenAI lanzó ChatGPT para Apple Watch: permite usar asistentes de IA desde el reloj" /></p><p>La nueva aplicación permite comunicarse con los agentes personales Dots mediante mensajes o llamadas. Está disponible para usuarios con suscripciones pagas y requiere watchOS 26 o posterior.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Access-your-dot-on-Apple-Watch-1-14-screenshot-1000x600.jpg" type="image/jpeg" />
+    </item>
 
     <item>
       <title><![CDATA[Apple y Micron sellan un acuerdo de US$ 8.500 millones para fabricar chips de memoria en Estados Unidos]]></title>
@@ -41,15 +50,6 @@
       <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/06/GettyImages-2191761606.jpg-1000x600.webp" alt="Claude ya permite crear widgets personalizados para iPhone y Android con inteligencia artificial" /></p><p>La nueva función de Anthropic permite diseñar widgets mediante instrucciones de texto, personalizar su apariencia y mostrar información de aplicaciones conectadas.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/06/GettyImages-2191761606.jpg-1000x600.webp" type="image/webp" />
-    </item>
-
-    <item>
-      <title><![CDATA[ChatGPT volvió a ser la aplicación más descargada de iPhone en Estados Unidos]]></title>
-      <link>https://ultimasgeek.com/chatgpt-volvio-a-ser-la-aplicacion-mas-descargada-de-iphone-en-estados-unidos/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/chatgpt-volvio-a-ser-la-aplicacion-mas-descargada-de-iphone-en-estados-unidos/</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2025/12/ChatGPT-Voice-Chat-713014516-1000x600.jpeg" alt="ChatGPT volvió a ser la aplicación más descargada de iPhone en Estados Unidos" /></p><p>El chatbot de OpenAI lideró el ranking de aplicaciones gratuitas de Apple por segundo año consecutivo. Google Gemini quedó segundo y superó a TikTok, WhatsApp e Instagram.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2025/12/ChatGPT-Voice-Chat-713014516-1000x600.jpeg" type="image/jpeg" />
     </item>
 
     <item>
@@ -170,12 +170,12 @@
     </item>
 
     <item>
-      <title><![CDATA[Google lanzó Gemini Minis, asistentes de IA que trabajan como empleados virtuales]]></title>
-      <link>https://ultimasgeek.com/google-lanzo-gemini-minis-asistentes-de-ia-que-trabajan-como-empleados-virtuales/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/google-lanzo-gemini-minis-asistentes-de-ia-que-trabajan-como-empleados-virtuales/</guid>
+      <title><![CDATA[ChatGPT volvió a ser la aplicación más descargada de iPhone en Estados Unidos]]></title>
+      <link>https://ultimasgeek.com/chatgpt-volvio-a-ser-la-aplicacion-mas-descargada-de-iphone-en-estados-unidos/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/chatgpt-volvio-a-ser-la-aplicacion-mas-descargada-de-iphone-en-estados-unidos/</guid>
       <pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Screenshot-2026-12-08-at-4.09.26-PM-1000x600.webp" alt="Google lanzó Gemini Minis, asistentes de IA que trabajan como empleados virtuales" /></p><p>La compañía presentó nuevos agentes de inteligencia artificial que pueden gestionar correos, organizar tareas y colaborar con equipos dentro de Google Workspace.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Screenshot-2026-12-08-at-4.09.26-PM-1000x600.webp" type="image/webp" />
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2025/12/ChatGPT-Voice-Chat-713014516-1000x600.jpeg" alt="ChatGPT volvió a ser la aplicación más descargada de iPhone en Estados Unidos" /></p><p>El chatbot de OpenAI lideró el ranking de aplicaciones gratuitas de Apple por segundo año consecutivo. Google Gemini quedó segundo y superó a TikTok, WhatsApp e Instagram.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2025/12/ChatGPT-Voice-Chat-713014516-1000x600.jpeg" type="image/jpeg" />
     </item>
 
     <item>
@@ -224,12 +224,12 @@
     </item>
 
     <item>
-      <title><![CDATA[YouTube dejará de pagar por la música creada con inteligencia artificial]]></title>
-      <link>https://ultimasgeek.com/youtube-dejara-de-pagar-por-la-musica-creada-con-inteligencia-artificial/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/youtube-dejara-de-pagar-por-la-musica-creada-con-inteligencia-artificial/</guid>
-      <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/02/6348271a203f9-197751651-1000x600.jpeg" alt="YouTube dejará de pagar por la música creada con inteligencia artificial" /></p><p>La plataforma excluirá las canciones generadas íntegramente con IA de los ingresos por suscripciones de YouTube Premium y YouTube Music. Además, incorporará herramientas para detectar voces de artistas clonadas sin autorización.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/02/6348271a203f9-197751651-1000x600.jpeg" type="image/jpeg" />
+      <title><![CDATA[Google lanzó Gemini Minis, asistentes de IA que trabajan como empleados virtuales]]></title>
+      <link>https://ultimasgeek.com/google-lanzo-gemini-minis-asistentes-de-ia-que-trabajan-como-empleados-virtuales/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/google-lanzo-gemini-minis-asistentes-de-ia-que-trabajan-como-empleados-virtuales/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Screenshot-2026-12-08-at-4.09.26-PM-1000x600.webp" alt="Google lanzó Gemini Minis, asistentes de IA que trabajan como empleados virtuales" /></p><p>La compañía presentó nuevos agentes de inteligencia artificial que pueden gestionar correos, organizar tareas y colaborar con equipos dentro de Google Workspace.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Screenshot-2026-12-08-at-4.09.26-PM-1000x600.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
