@@ -5,7 +5,7 @@
     <link>https://ultimasgeek.com/</link>
     <atom:link href="https://franvillafanez.github.io/ultimasgeek-rss/rss.xml" rel="self" type="application/rss+xml" />
     <description>Feed generado automáticamente desde la home</description>
-    <lastBuildDate>Fri, 18 Dec 2026 14:42:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:30:40 +0000</lastBuildDate>
 
     <item>
       <title><![CDATA[OpenAI lanzó ChatGPT para Apple Watch: permite usar asistentes de IA desde el reloj]]></title>
@@ -53,6 +53,15 @@
     </item>
 
     <item>
+      <title><![CDATA[Google presentó Gemini Helium, su nueva inteligencia artificial que promete respuestas más rápidas y menos errores]]></title>
+      <link>https://ultimasgeek.com/google-presento-gemini-helium-su-nueva-inteligencia-artificial-que-promete-respuestas-mas-rapidas-y-menos-errores/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/google-presento-gemini-helium-su-nueva-inteligencia-artificial-que-promete-respuestas-mas-rapidas-y-menos-errores/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/CleanShot-2026-12-18-at-14.35.20-1000x600.png" alt="Google presentó Gemini Helium, su nueva inteligencia artificial que promete respuestas más rápidas y menos errores" /></p><p>El nuevo modelo de IA reduce más del 40% la cantidad de tokens utilizados frente a Gemini Hydrogen y mejora el rendimiento en programación y tareas complejas. Ya comenzó a llegar a los usuarios.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/CleanShot-2026-12-18-at-14.35.20-1000x600.png" type="image/png" />
+    </item>
+
+    <item>
       <title><![CDATA[Google amplía el acceso a Gemini Agent: su asistente de IA ya se puede usar gratis en cuatro países]]></title>
       <link>https://ultimasgeek.com/google-amplia-el-acceso-a-gemini-agent-su-asistente-de-ia-ya-se-puede-usar-gratis-en-cuatro-paises/</link>
       <guid isPermaLink="true">https://ultimasgeek.com/google-amplia-el-acceso-a-gemini-agent-su-asistente-de-ia-ya-se-puede-usar-gratis-en-cuatro-paises/</guid>
@@ -86,15 +95,6 @@
       <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimas-geek-12dic-live-1000x600.jpg" alt="Gemini Live permite escribir sin cortar la conversación por voz" /></p><p>La app de Google empieza a desplegar una interfaz que combina teclado y micrófono en una misma sesión. El cambio ya se vio en equipos Android y iPhone.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimas-geek-12dic-live-1000x600.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
-      <title><![CDATA[Google abre la beta del nuevo diseño de Android Auto]]></title>
-      <link>https://ultimasgeek.com/android-auto-rediseno-beta-abierta/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/android-auto-rediseno-beta-abierta/</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimas-geek-12dic-auto-1000x600.jpg" alt="Google abre la beta del nuevo diseño de Android Auto" /></p><p>La prueba amplía el acceso a una interfaz con mapas de borde a borde, modo claro y ajustes rápidos. Por ahora, hace falta una pantalla táctil.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimas-geek-12dic-auto-1000x600.jpg" type="image/jpeg" />
     </item>
 
     <item>
@@ -161,15 +161,6 @@
     </item>
 
     <item>
-      <title><![CDATA[Claude Duet elimina la lista de espera y llega a más de 150 países: qué puede hacer esta inteligencia artificial]]></title>
-      <link>https://ultimasgeek.com/claude-duet-elimina-la-lista-de-espera-y-llega-a-mas-de-150-paises-que-puede-hacer-esta-inteligencia-artificial/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/claude-duet-elimina-la-lista-de-espera-y-llega-a-mas-de-150-paises-que-puede-hacer-esta-inteligencia-artificial/</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Diseno-sin-titulo-3-1-1000x600.jpg" alt="Claude Duet elimina la lista de espera y llega a más de 150 países: qué puede hacer esta inteligencia artificial" /></p><p>Anthropic amplió el acceso a su asistente de inteligencia artificial, que puede gestionar correos, organizar tareas y trabajar de forma autónoma incluso cuando el usuario cierra la aplicación.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Diseno-sin-titulo-3-1-1000x600.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
       <title><![CDATA[ChatGPT volvió a ser la aplicación más descargada de iPhone en Estados Unidos]]></title>
       <link>https://ultimasgeek.com/chatgpt-volvio-a-ser-la-aplicacion-mas-descargada-de-iphone-en-estados-unidos/</link>
       <guid isPermaLink="true">https://ultimasgeek.com/chatgpt-volvio-a-ser-la-aplicacion-mas-descargada-de-iphone-en-estados-unidos/</guid>
@@ -215,12 +206,12 @@
     </item>
 
     <item>
-      <title><![CDATA[Claude llega al Apple Watch: Anthropic lanzó su primera app para el reloj de Apple]]></title>
-      <link>https://ultimasgeek.com/claude-llega-al-apple-watch-anthropic-lanzo-su-primera-app-para-el-reloj-de-apple/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/claude-llega-al-apple-watch-anthropic-lanzo-su-primera-app-para-el-reloj-de-apple/</guid>
-      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/01/Foto-2-1-1000x600.jpg" alt="Claude llega al Apple Watch: Anthropic lanzó su primera app para el reloj de Apple" /></p><p>La aplicación permite hablar con la inteligencia artificial desde la muñeca, retomar conversaciones anteriores y elegir modelos, voces e idiomas. Está disponible para todos los planes de Claude.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/01/Foto-2-1-1000x600.jpg" type="image/jpeg" />
+      <title><![CDATA[Google abre la beta del nuevo diseño de Android Auto]]></title>
+      <link>https://ultimasgeek.com/android-auto-rediseno-beta-abierta/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/android-auto-rediseno-beta-abierta/</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimas-geek-12dic-auto-1000x600.jpg" alt="Google abre la beta del nuevo diseño de Android Auto" /></p><p>La prueba amplía el acceso a una interfaz con mapas de borde a borde, modo claro y ajustes rápidos. Por ahora, hace falta una pantalla táctil.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimas-geek-12dic-auto-1000x600.jpg" type="image/jpeg" />
     </item>
 
     <item>
@@ -230,6 +221,15 @@
       <pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Screenshot-2026-12-08-at-4.09.26-PM-1000x600.webp" alt="Google lanzó Gemini Minis, asistentes de IA que trabajan como empleados virtuales" /></p><p>La compañía presentó nuevos agentes de inteligencia artificial que pueden gestionar correos, organizar tareas y colaborar con equipos dentro de Google Workspace.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Screenshot-2026-12-08-at-4.09.26-PM-1000x600.webp" type="image/webp" />
+    </item>
+
+    <item>
+      <title><![CDATA[YouTube dejará de pagar por la música creada con inteligencia artificial]]></title>
+      <link>https://ultimasgeek.com/youtube-dejara-de-pagar-por-la-musica-creada-con-inteligencia-artificial/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/youtube-dejara-de-pagar-por-la-musica-creada-con-inteligencia-artificial/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/02/6348271a203f9-197751651-1000x600.jpeg" alt="YouTube dejará de pagar por la música creada con inteligencia artificial" /></p><p>La plataforma excluirá las canciones generadas íntegramente con IA de los ingresos por suscripciones de YouTube Premium y YouTube Music. Además, incorporará herramientas para detectar voces de artistas clonadas sin autorización.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/02/6348271a203f9-197751651-1000x600.jpeg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
