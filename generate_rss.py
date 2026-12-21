@@ -2,6 +2,7 @@ import re
 import sys
 import html
 import datetime as dt
+import time
 from email.utils import format_datetime
 
 import requests
@@ -57,10 +58,23 @@ session.headers.update(
 )
 
 
-def fetch(url: str) -> str:
-    r = session.get(url, timeout=TIMEOUT)
-    r.raise_for_status()
-    return r.text
+def fetch(url: str, attempts: int = 3) -> str:
+    # La home es el único fetch sin red de contención: si ultimasgeek.com
+    # tarda o devuelve un error transitorio, cae toda la corrida horaria.
+    # Reintentamos con espera creciente antes de darla por perdida.
+    last_err = None
+    for attempt in range(attempts):
+        try:
+            r = session.get(url, timeout=TIMEOUT)
+            r.raise_for_status()
+            return r.text
+        except requests.RequestException as e:
+            last_err = e
+            if attempt < attempts - 1:
+                wait = 5 * (attempt + 1)
+                print(f"[WARN] Falló {url} ({e}); reintento en {wait}s", file=sys.stderr)
+                time.sleep(wait)
+    raise last_err
 
 
 def normalize_url(url: str) -> str:
