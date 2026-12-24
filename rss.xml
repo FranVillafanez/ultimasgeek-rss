@@ -5,7 +5,7 @@
     <link>https://ultimasgeek.com/</link>
     <atom:link href="https://franvillafanez.github.io/ultimasgeek-rss/rss.xml" rel="self" type="application/rss+xml" />
     <description>Feed generado automáticamente desde la home</description>
-    <lastBuildDate>Thu, 24 Dec 2026 05:38:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:19:29 +0000</lastBuildDate>
 
     <item>
       <title><![CDATA[Grok Bot llega a iMessage y permite usar inteligencia artificial en chats grupales]]></title>
@@ -53,6 +53,15 @@
     </item>
 
     <item>
+      <title><![CDATA[YouTube Music estrena portadas a pantalla completa y permite fijar favoritos en la biblioteca]]></title>
+      <link>https://ultimasgeek.com/youtube-music-estrena-portadas-a-pantalla-completa-y-permite-fijar-favoritos-en-la-biblioteca/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/youtube-music-estrena-portadas-a-pantalla-completa-y-permite-fijar-favoritos-en-la-biblioteca/</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/02/d1e11e70ba9497a332a03630ad6a5b83_fgraphic-1000x500.png" alt="YouTube Music estrena portadas a pantalla completa y permite fijar favoritos en la biblioteca" /></p><p>La aplicación incorpora dos novedades para Android y iPhone que cambian la visualización de las canciones y facilitan el acceso a álbumes, artistas, listas de reproducción y podcasts.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/02/d1e11e70ba9497a332a03630ad6a5b83_fgraphic-1000x500.png" type="image/png" />
+    </item>
+
+    <item>
       <title><![CDATA[Cómo crear archivos de Word, Excel y PDF desde el chat de Gemini]]></title>
       <link>https://ultimasgeek.com/como-crear-archivos-de-word-excel-y-pdf-desde-el-chat-de-gemini/</link>
       <guid isPermaLink="true">https://ultimasgeek.com/como-crear-archivos-de-word-excel-y-pdf-desde-el-chat-de-gemini/</guid>
@@ -77,15 +86,6 @@
       <pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/CleanShot-2026-12-18-at-14.35.20-1000x600.png" alt="Google presentó Gemini Helium, su nueva inteligencia artificial que promete respuestas más rápidas y menos errores" /></p><p>El nuevo modelo de IA reduce más del 40% la cantidad de tokens utilizados frente a Gemini Hydrogen y mejora el rendimiento en programación y tareas complejas. Ya comenzó a llegar a los usuarios.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/CleanShot-2026-12-18-at-14.35.20-1000x600.png" type="image/png" />
-    </item>
-
-    <item>
-      <title><![CDATA[Google amplía el acceso a Gemini Agent: su asistente de IA ya se puede usar gratis en cuatro países]]></title>
-      <link>https://ultimasgeek.com/google-amplia-el-acceso-a-gemini-agent-su-asistente-de-ia-ya-se-puede-usar-gratis-en-cuatro-paises/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/google-amplia-el-acceso-a-gemini-agent-su-asistente-de-ia-ya-se-puede-usar-gratis-en-cuatro-paises/</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300-1000x600.png" alt="Google amplía el acceso a Gemini Agent: su asistente de IA ya se puede usar gratis en cuatro países" /></p><p>La nueva función permite gestionar correos, organizar tareas y recibir avisos personalizados. Google comenzó a habilitarla para usuarios de Estados Unidos, Canadá, Australia y Corea del Sur.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300-1000x600.png" type="image/png" />
     </item>
 
     <item>
@@ -134,12 +134,12 @@
     </item>
 
     <item>
-      <title><![CDATA[Google presentó Titanium, una inteligencia artificial que detecta fallas de seguridad en minutos]]></title>
-      <link>https://ultimasgeek.com/google-presento-titanium-una-inteligencia-artificial-que-detecta-fallas-de-seguridad-en-minutos/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/google-presento-titanium-una-inteligencia-artificial-que-detecta-fallas-de-seguridad-en-minutos/</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/02/chatbot-deep-gemini-avanada-1920x1080-332069063-1000x600.png" alt="Google presentó Titanium, una inteligencia artificial que detecta fallas de seguridad en minutos" /></p><p>El nuevo modelo de Google está diseñado para encontrar vulnerabilidades, analizar ataques informáticos y corregir errores de software. Durante una prueba, investigadores identificaron más de 100 fallas desconocidas en apenas 48 horas.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/02/chatbot-deep-gemini-avanada-1920x1080-332069063-1000x600.png" type="image/png" />
+      <title><![CDATA[Google amplía el acceso a Gemini Agent: su asistente de IA ya se puede usar gratis en cuatro países]]></title>
+      <link>https://ultimasgeek.com/google-amplia-el-acceso-a-gemini-agent-su-asistente-de-ia-ya-se-puede-usar-gratis-en-cuatro-paises/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/google-amplia-el-acceso-a-gemini-agent-su-asistente-de-ia-ya-se-puede-usar-gratis-en-cuatro-paises/</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300-1000x600.png" alt="Google amplía el acceso a Gemini Agent: su asistente de IA ya se puede usar gratis en cuatro países" /></p><p>La nueva función permite gestionar correos, organizar tareas y recibir avisos personalizados. Google comenzó a habilitarla para usuarios de Estados Unidos, Canadá, Australia y Corea del Sur.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300-1000x600.png" type="image/png" />
     </item>
 
     <item>
@@ -206,6 +206,15 @@
     </item>
 
     <item>
+      <title><![CDATA[Google presentó Titanium, una inteligencia artificial que detecta fallas de seguridad en minutos]]></title>
+      <link>https://ultimasgeek.com/google-presento-titanium-una-inteligencia-artificial-que-detecta-fallas-de-seguridad-en-minutos/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/google-presento-titanium-una-inteligencia-artificial-que-detecta-fallas-de-seguridad-en-minutos/</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/02/chatbot-deep-gemini-avanada-1920x1080-332069063-1000x600.png" alt="Google presentó Titanium, una inteligencia artificial que detecta fallas de seguridad en minutos" /></p><p>El nuevo modelo de Google está diseñado para encontrar vulnerabilidades, analizar ataques informáticos y corregir errores de software. Durante una prueba, investigadores identificaron más de 100 fallas desconocidas en apenas 48 horas.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/02/chatbot-deep-gemini-avanada-1920x1080-332069063-1000x600.png" type="image/png" />
+    </item>
+
+    <item>
       <title><![CDATA[Google renueva Gemini para convertirlo en un asistente personal más autónomo]]></title>
       <link>https://ultimasgeek.com/google-gemini-agent-asistente-inteligencia-artificial/</link>
       <guid isPermaLink="true">https://ultimasgeek.com/google-gemini-agent-asistente-inteligencia-artificial/</guid>
@@ -221,15 +230,6 @@
       <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimas-geek-12dic-live-1000x600.jpg" alt="Gemini Live permite escribir sin cortar la conversación por voz" /></p><p>La app de Google empieza a desplegar una interfaz que combina teclado y micrófono en una misma sesión. El cambio ya se vio en equipos Android y iPhone.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimas-geek-12dic-live-1000x600.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
-      <title><![CDATA[Google abre la beta del nuevo diseño de Android Auto]]></title>
-      <link>https://ultimasgeek.com/android-auto-rediseno-beta-abierta/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/android-auto-rediseno-beta-abierta/</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimas-geek-12dic-auto-1000x600.jpg" alt="Google abre la beta del nuevo diseño de Android Auto" /></p><p>La prueba amplía el acceso a una interfaz con mapas de borde a borde, modo claro y ajustes rápidos. Por ahora, hace falta una pantalla táctil.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimas-geek-12dic-auto-1000x600.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
