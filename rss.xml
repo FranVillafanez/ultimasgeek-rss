@@ -5,7 +5,16 @@
     <link>https://ultimasgeek.com/</link>
     <atom:link href="https://franvillafanez.github.io/ultimasgeek-rss/rss.xml" rel="self" type="application/rss+xml" />
     <description>Feed generado automáticamente desde la home</description>
-    <lastBuildDate>Wed, 30 Dec 2026 07:39:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:47:53 +0000</lastBuildDate>
+
+    <item>
+      <title><![CDATA[OpenAI permite crear y probar aplicaciones para iPhone y iPad desde Codex Cloud]]></title>
+      <link>https://ultimasgeek.com/openai-codex-cloud-apps-iphone-ipad/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/openai-codex-cloud-apps-iphone-ipad/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/codex-apps-ios-1000x600.jpg" alt="OpenAI permite crear y probar aplicaciones para iPhone y iPad desde Codex Cloud" /></p><p>La nueva función ofrece una vista interactiva dentro del entorno de desarrollo en la nube. Está disponible para usuarios con acceso a Codex Cloud en los planes Plus, Pro y Business.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/codex-apps-ios-1000x600.jpg" type="image/jpeg" />
+    </item>
 
     <item>
       <title><![CDATA[Grok Bot llega a iMessage y permite usar inteligencia artificial en chats grupales]]></title>
@@ -44,12 +53,21 @@
     </item>
 
     <item>
-      <title><![CDATA[OpenAI lanzó ChatGPT para Apple Watch: permite usar asistentes de IA desde el reloj]]></title>
-      <link>https://ultimasgeek.com/openai-lanzo-chatgpt-para-apple-watch-permite-usar-asistentes-de-ia-desde-el-reloj/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/openai-lanzo-chatgpt-para-apple-watch-permite-usar-asistentes-de-ia-desde-el-reloj/</guid>
-      <pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Access-your-dot-on-Apple-Watch-1-14-screenshot-1000x600.jpg" alt="OpenAI lanzó ChatGPT para Apple Watch: permite usar asistentes de IA desde el reloj" /></p><p>La nueva aplicación permite comunicarse con los agentes personales Dots mediante mensajes o llamadas. Está disponible para usuarios con suscripciones pagas y requiere watchOS 26 o posterior.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Access-your-dot-on-Apple-Watch-1-14-screenshot-1000x600.jpg" type="image/jpeg" />
+      <title><![CDATA[Gmail mantendrá el envío desde otras direcciones, pero cambiará la recepción en enero]]></title>
+      <link>https://ultimasgeek.com/gmail-cuentas-externas-pop-enero-2027/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/gmail-cuentas-externas-pop-enero-2027/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/gmail-cuentas-externas-1000x600.jpg" alt="Gmail mantendrá el envío desde otras direcciones, pero cambiará la recepción en enero" /></p><p>Google conservará la opción de enviar mensajes con cuentas externas. Sin embargo, la versión web dejará de importar nuevos correos mediante POP y retirará Gmailify a partir de enero de 2027.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/gmail-cuentas-externas-1000x600.jpg" type="image/jpeg" />
+    </item>
+
+    <item>
+      <title><![CDATA[Google confirma el robo de código de dos modelos de Gemini 4]]></title>
+      <link>https://ultimasgeek.com/google-robo-codigo-gemini-4/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/google-robo-codigo-gemini-4/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/gemini-robo-codigo-1000x600.jpg" alt="Google confirma el robo de código de dos modelos de Gemini 4" /></p><p>La intrusión se produjo durante Navidad en un entorno aislado de pruebas. La empresa sostiene que no detectó accesos a datos de los usuarios ni alteraciones de los modelos.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/gemini-robo-codigo-1000x600.jpg" type="image/jpeg" />
     </item>
 
     <item>
@@ -68,24 +86,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/02/d1e11e70ba9497a332a03630ad6a5b83_fgraphic-1000x500.png" alt="YouTube Music estrena portadas a pantalla completa y permite fijar favoritos en la biblioteca" /></p><p>La aplicación incorpora dos novedades para Android y iPhone que cambian la visualización de las canciones y facilitan el acceso a álbumes, artistas, listas de reproducción y podcasts.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/02/d1e11e70ba9497a332a03630ad6a5b83_fgraphic-1000x500.png" type="image/png" />
-    </item>
-
-    <item>
-      <title><![CDATA[Cómo crear archivos de Word, Excel y PDF desde el chat de Gemini]]></title>
-      <link>https://ultimasgeek.com/como-crear-archivos-de-word-excel-y-pdf-desde-el-chat-de-gemini/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/como-crear-archivos-de-word-excel-y-pdf-desde-el-chat-de-gemini/</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimasgeek-gemini-1000x600.jpg" alt="Cómo crear archivos de Word, Excel y PDF desde el chat de Gemini" /></p><p>El asistente de Google puede entregar un archivo descargable, además de una respuesta escrita. Generar, editar y exportar no siempre están disponibles en los mismos formatos.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimasgeek-gemini-1000x600.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
-      <title><![CDATA[Google actualiza NotebookLM: ahora permite crear podcasts con música, efectos y distintas voces]]></title>
-      <link>https://ultimasgeek.com/google-actualiza-notebooklm-ahora-permite-crear-podcasts-con-musica-efectos-y-distintas-voces/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/google-actualiza-notebooklm-ahora-permite-crear-podcasts-con-musica-efectos-y-distintas-voces/</guid>
-      <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/0_V4gRlbePO88jj40L-1000x600.jpeg" alt="Google actualiza NotebookLM: ahora permite crear podcasts con música, efectos y distintas voces" /></p><p>La nueva función de inteligencia artificial permite transformar documentos y apuntes en producciones de audio personalizadas, con diferentes narradores, idiomas y estilos.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/0_V4gRlbePO88jj40L-1000x600.jpeg" type="image/jpeg" />
     </item>
 
     <item>
@@ -143,12 +143,39 @@
     </item>
 
     <item>
+      <title><![CDATA[Cómo crear archivos de Word, Excel y PDF desde el chat de Gemini]]></title>
+      <link>https://ultimasgeek.com/como-crear-archivos-de-word-excel-y-pdf-desde-el-chat-de-gemini/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/como-crear-archivos-de-word-excel-y-pdf-desde-el-chat-de-gemini/</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimasgeek-gemini-1000x600.jpg" alt="Cómo crear archivos de Word, Excel y PDF desde el chat de Gemini" /></p><p>El asistente de Google puede entregar un archivo descargable, además de una respuesta escrita. Generar, editar y exportar no siempre están disponibles en los mismos formatos.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimasgeek-gemini-1000x600.jpg" type="image/jpeg" />
+    </item>
+
+    <item>
+      <title><![CDATA[Google actualiza NotebookLM: ahora permite crear podcasts con música, efectos y distintas voces]]></title>
+      <link>https://ultimasgeek.com/google-actualiza-notebooklm-ahora-permite-crear-podcasts-con-musica-efectos-y-distintas-voces/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/google-actualiza-notebooklm-ahora-permite-crear-podcasts-con-musica-efectos-y-distintas-voces/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/0_V4gRlbePO88jj40L-1000x600.jpeg" alt="Google actualiza NotebookLM: ahora permite crear podcasts con música, efectos y distintas voces" /></p><p>La nueva función de inteligencia artificial permite transformar documentos y apuntes en producciones de audio personalizadas, con diferentes narradores, idiomas y estilos.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/0_V4gRlbePO88jj40L-1000x600.jpeg" type="image/jpeg" />
+    </item>
+
+    <item>
       <title><![CDATA[Google presentó Gemini Helium, su nueva inteligencia artificial que promete respuestas más rápidas y menos errores]]></title>
       <link>https://ultimasgeek.com/google-presento-gemini-helium-su-nueva-inteligencia-artificial-que-promete-respuestas-mas-rapidas-y-menos-errores/</link>
       <guid isPermaLink="true">https://ultimasgeek.com/google-presento-gemini-helium-su-nueva-inteligencia-artificial-que-promete-respuestas-mas-rapidas-y-menos-errores/</guid>
       <pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/CleanShot-2026-12-18-at-14.35.20-1000x600.png" alt="Google presentó Gemini Helium, su nueva inteligencia artificial que promete respuestas más rápidas y menos errores" /></p><p>El nuevo modelo de IA reduce más del 40% la cantidad de tokens utilizados frente a Gemini Hydrogen y mejora el rendimiento en programación y tareas complejas. Ya comenzó a llegar a los usuarios.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/CleanShot-2026-12-18-at-14.35.20-1000x600.png" type="image/png" />
+    </item>
+
+    <item>
+      <title><![CDATA[OpenAI lanzó ChatGPT para Apple Watch: permite usar asistentes de IA desde el reloj]]></title>
+      <link>https://ultimasgeek.com/openai-lanzo-chatgpt-para-apple-watch-permite-usar-asistentes-de-ia-desde-el-reloj/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/openai-lanzo-chatgpt-para-apple-watch-permite-usar-asistentes-de-ia-desde-el-reloj/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Access-your-dot-on-Apple-Watch-1-14-screenshot-1000x600.jpg" alt="OpenAI lanzó ChatGPT para Apple Watch: permite usar asistentes de IA desde el reloj" /></p><p>La nueva aplicación permite comunicarse con los agentes personales Dots mediante mensajes o llamadas. Está disponible para usuarios con suscripciones pagas y requiere watchOS 26 o posterior.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/Access-your-dot-on-Apple-Watch-1-14-screenshot-1000x600.jpg" type="image/jpeg" />
     </item>
 
     <item>
@@ -197,39 +224,12 @@
     </item>
 
     <item>
-      <title><![CDATA[Apple lanzó un nuevo plan para comprar iPhone en cuotas, pero podrá bloquear aplicaciones si no se paga]]></title>
-      <link>https://ultimasgeek.com/apple-lanzo-un-nuevo-plan-para-comprar-iphone-en-cuotas-pero-podra-bloquear-aplicaciones-si-no-se-paga/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/apple-lanzo-un-nuevo-plan-para-comprar-iphone-en-cuotas-pero-podra-bloquear-aplicaciones-si-no-se-paga/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/09/Apple-iPhone-18-Pro-color-lineup-260909-1000x600.jpg" alt="Apple lanzó un nuevo plan para comprar iPhone en cuotas, pero podrá bloquear aplicaciones si no se paga" /></p><p>La compañía presentó Managed Financing, un sistema de financiación para adquirir un iPhone 15 o posterior. Debutó en Sudáfrica y contempla restricciones en los equipos ante atrasos en los pagos.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/09/Apple-iPhone-18-Pro-color-lineup-260909-1000x600.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
       <title><![CDATA[Google amplía el acceso a Gemini Agent: su asistente de IA ya se puede usar gratis en cuatro países]]></title>
       <link>https://ultimasgeek.com/google-amplia-el-acceso-a-gemini-agent-su-asistente-de-ia-ya-se-puede-usar-gratis-en-cuatro-paises/</link>
       <guid isPermaLink="true">https://ultimasgeek.com/google-amplia-el-acceso-a-gemini-agent-su-asistente-de-ia-ya-se-puede-usar-gratis-en-cuatro-paises/</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300-1000x600.png" alt="Google amplía el acceso a Gemini Agent: su asistente de IA ya se puede usar gratis en cuatro países" /></p><p>La nueva función permite gestionar correos, organizar tareas y recibir avisos personalizados. Google comenzó a habilitarla para usuarios de Estados Unidos, Canadá, Australia y Corea del Sur.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300-1000x600.png" type="image/png" />
-    </item>
-
-    <item>
-      <title><![CDATA[Google presentó Titanium, una inteligencia artificial que detecta fallas de seguridad en minutos]]></title>
-      <link>https://ultimasgeek.com/google-presento-titanium-una-inteligencia-artificial-que-detecta-fallas-de-seguridad-en-minutos/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/google-presento-titanium-una-inteligencia-artificial-que-detecta-fallas-de-seguridad-en-minutos/</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/02/chatbot-deep-gemini-avanada-1920x1080-332069063-1000x600.png" alt="Google presentó Titanium, una inteligencia artificial que detecta fallas de seguridad en minutos" /></p><p>El nuevo modelo de Google está diseñado para encontrar vulnerabilidades, analizar ataques informáticos y corregir errores de software. Durante una prueba, investigadores identificaron más de 100 fallas desconocidas en apenas 48 horas.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/02/chatbot-deep-gemini-avanada-1920x1080-332069063-1000x600.png" type="image/png" />
-    </item>
-
-    <item>
-      <title><![CDATA[Google renueva Gemini para convertirlo en un asistente personal más autónomo]]></title>
-      <link>https://ultimasgeek.com/google-gemini-agent-asistente-inteligencia-artificial/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/google-gemini-agent-asistente-inteligencia-artificial/</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/04/Gemini_for_MacOS_01_Hero_16x9.width-1200.format-webp-1000x600.webp" alt="Google renueva Gemini para convertirlo en un asistente personal más autónomo" /></p><p>La compañía incorpora una nueva interfaz que permite delegar tareas, consultar correos, buscar productos y realizar llamadas. También amplía las capacidades de Gemini Live.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/04/Gemini_for_MacOS_01_Hero_16x9.width-1200.format-webp-1000x600.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
