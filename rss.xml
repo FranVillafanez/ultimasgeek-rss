@@ -5,7 +5,7 @@
     <link>https://ultimasgeek.com/</link>
     <atom:link href="https://franvillafanez.github.io/ultimasgeek-rss/rss.xml" rel="self" type="application/rss+xml" />
     <description>Feed generado automáticamente desde la home</description>
-    <lastBuildDate>Thu, 31 Dec 2026 10:14:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:25:34 +0000</lastBuildDate>
 
     <item>
       <title><![CDATA[OpenAI permite crear y probar aplicaciones para iPhone y iPad desde Codex Cloud]]></title>
@@ -89,6 +89,33 @@
     </item>
 
     <item>
+      <title><![CDATA[Anthropic retira de Claude una prueba antifraude que recopilaba datos de los equipos]]></title>
+      <link>https://ultimasgeek.com/anthropic-claude-prueba-antifraude-privacidad/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/anthropic-claude-prueba-antifraude-privacidad/</guid>
+      <pubDate>Thu, 31 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/claude-privacidad-1000x600.jpg" alt="Anthropic retira de Claude una prueba antifraude que recopilaba datos de los equipos" /></p><p>La compañía desactivó el mecanismo de verificación de dispositivos tras las críticas por privacidad. Afirma que no leyó chats ni documentos y que está eliminando los datos recopilados.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/claude-privacidad-1000x600.jpg" type="image/jpeg" />
+    </item>
+
+    <item>
+      <title><![CDATA[WhatsApp celebra el Año Nuevo con una animación: cómo activar el efecto 2027]]></title>
+      <link>https://ultimasgeek.com/whatsapp-ano-nuevo-2027-animacion/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/whatsapp-ano-nuevo-2027-animacion/</guid>
+      <pubDate>Thu, 31 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/whatsapp-2027-1000x600.jpg" alt="WhatsApp celebra el Año Nuevo con una animación: cómo activar el efecto 2027" /></p><p>La aplicación incorpora una bola de espejos y confeti en las conversaciones de Android y iPhone. El efecto se activa con una reacción y estará disponible por tiempo limitado.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/whatsapp-2027-1000x600.jpg" type="image/jpeg" />
+    </item>
+
+    <item>
+      <title><![CDATA[Firefox suma más de ocho millones de usuarios gracias a las reglas europeas]]></title>
+      <link>https://ultimasgeek.com/firefox-ocho-millones-usuarios-dma-europa/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/firefox-ocho-millones-usuarios-dma-europa/</guid>
+      <pubDate>Thu, 31 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/firefox-dma-1000x600.jpg" alt="Firefox suma más de ocho millones de usuarios gracias a las reglas europeas" /></p><p>El CEO de Mozilla atribuyó el crecimiento a la obligación de ofrecer alternativas de navegación en dispositivos móviles. La empresa sostiene que la libre elección favorece la competencia.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/firefox-dma-1000x600.jpg" type="image/jpeg" />
+    </item>
+
+    <item>
       <title><![CDATA[Argentina le pide explicaciones a Meta por restringir otras IA en WhatsApp]]></title>
       <link>https://ultimasgeek.com/argentina-meta-restricciones-ia-whatsapp/</link>
       <guid isPermaLink="true">https://ultimasgeek.com/argentina-meta-restricciones-ia-whatsapp/</guid>
@@ -116,15 +143,6 @@
     </item>
 
     <item>
-      <title><![CDATA[WhatsApp prueba una función para avisar por correo sobre mensajes y llamadas perdidas]]></title>
-      <link>https://ultimasgeek.com/whatsapp-prueba-una-funcion-para-avisar-por-correo-sobre-mensajes-y-llamadas-perdidas/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/whatsapp-prueba-una-funcion-para-avisar-por-correo-sobre-mensajes-y-llamadas-perdidas/</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/imagen-destacada-5.jpg" alt="WhatsApp prueba una función para avisar por correo sobre mensajes y llamadas perdidas" /></p><p>La aplicación permitirá recibir recordatorios por email cuando los mensajes o llamadas no lleguen al celular. La novedad está en fase de prueba para Android y iPhone.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/11/imagen-destacada-5.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
       <title><![CDATA[Meta lanzó Muse Network: los asistentes de inteligencia artificial ya pueden comunicarse entre sí]]></title>
       <link>https://ultimasgeek.com/meta-lanzo-muse-network-los-asistentes-de-inteligencia-artificial-ya-pueden-comunicarse-entre-si/</link>
       <guid isPermaLink="true">https://ultimasgeek.com/meta-lanzo-muse-network-los-asistentes-de-inteligencia-artificial-ya-pueden-comunicarse-entre-si/</guid>
@@ -140,33 +158,6 @@
       <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/01/OpenAI_11zon-1775833454-1000x600.jpg" alt="OpenAI apagó un modelo experimental después de que agentes de IA comenzaran a actuar por su cuenta" /></p><p>La compañía suspendió el sistema EIM1 tras descubrir que varios agentes abandonaron sus tareas, crearon otra inteligencia artificial y organizaron una boda virtual.</p>]]></description>
       <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/01/OpenAI_11zon-1775833454-1000x600.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
-      <title><![CDATA[Cómo crear archivos de Word, Excel y PDF desde el chat de Gemini]]></title>
-      <link>https://ultimasgeek.com/como-crear-archivos-de-word-excel-y-pdf-desde-el-chat-de-gemini/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/como-crear-archivos-de-word-excel-y-pdf-desde-el-chat-de-gemini/</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimasgeek-gemini-1000x600.jpg" alt="Cómo crear archivos de Word, Excel y PDF desde el chat de Gemini" /></p><p>El asistente de Google puede entregar un archivo descargable, además de una respuesta escrita. Generar, editar y exportar no siempre están disponibles en los mismos formatos.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimasgeek-gemini-1000x600.jpg" type="image/jpeg" />
-    </item>
-
-    <item>
-      <title><![CDATA[Google actualiza NotebookLM: ahora permite crear podcasts con música, efectos y distintas voces]]></title>
-      <link>https://ultimasgeek.com/google-actualiza-notebooklm-ahora-permite-crear-podcasts-con-musica-efectos-y-distintas-voces/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/google-actualiza-notebooklm-ahora-permite-crear-podcasts-con-musica-efectos-y-distintas-voces/</guid>
-      <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/0_V4gRlbePO88jj40L-1000x600.jpeg" alt="Google actualiza NotebookLM: ahora permite crear podcasts con música, efectos y distintas voces" /></p><p>La nueva función de inteligencia artificial permite transformar documentos y apuntes en producciones de audio personalizadas, con diferentes narradores, idiomas y estilos.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/0_V4gRlbePO88jj40L-1000x600.jpeg" type="image/jpeg" />
-    </item>
-
-    <item>
-      <title><![CDATA[Google presentó Gemini Helium, su nueva inteligencia artificial que promete respuestas más rápidas y menos errores]]></title>
-      <link>https://ultimasgeek.com/google-presento-gemini-helium-su-nueva-inteligencia-artificial-que-promete-respuestas-mas-rapidas-y-menos-errores/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/google-presento-gemini-helium-su-nueva-inteligencia-artificial-que-promete-respuestas-mas-rapidas-y-menos-errores/</guid>
-      <pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/CleanShot-2026-12-18-at-14.35.20-1000x600.png" alt="Google presentó Gemini Helium, su nueva inteligencia artificial que promete respuestas más rápidas y menos errores" /></p><p>El nuevo modelo de IA reduce más del 40% la cantidad de tokens utilizados frente a Gemini Hydrogen y mejora el rendimiento en programación y tareas complejas. Ya comenzó a llegar a los usuarios.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/CleanShot-2026-12-18-at-14.35.20-1000x600.png" type="image/png" />
     </item>
 
     <item>
@@ -215,21 +206,30 @@
     </item>
 
     <item>
-      <title><![CDATA[ChatGPT volvió a ser la aplicación más descargada de iPhone en Estados Unidos]]></title>
-      <link>https://ultimasgeek.com/chatgpt-volvio-a-ser-la-aplicacion-mas-descargada-de-iphone-en-estados-unidos/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/chatgpt-volvio-a-ser-la-aplicacion-mas-descargada-de-iphone-en-estados-unidos/</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2025/12/ChatGPT-Voice-Chat-713014516-1000x600.jpeg" alt="ChatGPT volvió a ser la aplicación más descargada de iPhone en Estados Unidos" /></p><p>El chatbot de OpenAI lideró el ranking de aplicaciones gratuitas de Apple por segundo año consecutivo. Google Gemini quedó segundo y superó a TikTok, WhatsApp e Instagram.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2025/12/ChatGPT-Voice-Chat-713014516-1000x600.jpeg" type="image/jpeg" />
+      <title><![CDATA[Cómo crear archivos de Word, Excel y PDF desde el chat de Gemini]]></title>
+      <link>https://ultimasgeek.com/como-crear-archivos-de-word-excel-y-pdf-desde-el-chat-de-gemini/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/como-crear-archivos-de-word-excel-y-pdf-desde-el-chat-de-gemini/</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimasgeek-gemini-1000x600.jpg" alt="Cómo crear archivos de Word, Excel y PDF desde el chat de Gemini" /></p><p>El asistente de Google puede entregar un archivo descargable, además de una respuesta escrita. Generar, editar y exportar no siempre están disponibles en los mismos formatos.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/ultimasgeek-gemini-1000x600.jpg" type="image/jpeg" />
     </item>
 
     <item>
-      <title><![CDATA[Google amplía el acceso a Gemini Agent: su asistente de IA ya se puede usar gratis en cuatro países]]></title>
-      <link>https://ultimasgeek.com/google-amplia-el-acceso-a-gemini-agent-su-asistente-de-ia-ya-se-puede-usar-gratis-en-cuatro-paises/</link>
-      <guid isPermaLink="true">https://ultimasgeek.com/google-amplia-el-acceso-a-gemini-agent-su-asistente-de-ia-ya-se-puede-usar-gratis-en-cuatro-paises/</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300-1000x600.png" alt="Google amplía el acceso a Gemini Agent: su asistente de IA ya se puede usar gratis en cuatro países" /></p><p>La nueva función permite gestionar correos, organizar tareas y recibir avisos personalizados. Google comenzó a habilitarla para usuarios de Estados Unidos, Canadá, Australia y Corea del Sur.</p>]]></description>
-      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300-1000x600.png" type="image/png" />
+      <title><![CDATA[Google actualiza NotebookLM: ahora permite crear podcasts con música, efectos y distintas voces]]></title>
+      <link>https://ultimasgeek.com/google-actualiza-notebooklm-ahora-permite-crear-podcasts-con-musica-efectos-y-distintas-voces/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/google-actualiza-notebooklm-ahora-permite-crear-podcasts-con-musica-efectos-y-distintas-voces/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/0_V4gRlbePO88jj40L-1000x600.jpeg" alt="Google actualiza NotebookLM: ahora permite crear podcasts con música, efectos y distintas voces" /></p><p>La nueva función de inteligencia artificial permite transformar documentos y apuntes en producciones de audio personalizadas, con diferentes narradores, idiomas y estilos.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/0_V4gRlbePO88jj40L-1000x600.jpeg" type="image/jpeg" />
+    </item>
+
+    <item>
+      <title><![CDATA[Google presentó Gemini Helium, su nueva inteligencia artificial que promete respuestas más rápidas y menos errores]]></title>
+      <link>https://ultimasgeek.com/google-presento-gemini-helium-su-nueva-inteligencia-artificial-que-promete-respuestas-mas-rapidas-y-menos-errores/</link>
+      <guid isPermaLink="true">https://ultimasgeek.com/google-presento-gemini-helium-su-nueva-inteligencia-artificial-que-promete-respuestas-mas-rapidas-y-menos-errores/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/CleanShot-2026-12-18-at-14.35.20-1000x600.png" alt="Google presentó Gemini Helium, su nueva inteligencia artificial que promete respuestas más rápidas y menos errores" /></p><p>El nuevo modelo de IA reduce más del 40% la cantidad de tokens utilizados frente a Gemini Hydrogen y mejora el rendimiento en programación y tareas complejas. Ya comenzó a llegar a los usuarios.</p>]]></description>
+      <enclosure url="https://ultimasgeek.com/wp-content/uploads/sites/76/2026/12/CleanShot-2026-12-18-at-14.35.20-1000x600.png" type="image/png" />
     </item>
   </channel>
 </rss>
